@@ -4,7 +4,7 @@ import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import * as z from 'zod';
 import { useCart } from '@/context/CartProvider';
-import { useAuth } from '@/context/AuthContext';
+import { useUser } from '@/firebase';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
@@ -23,21 +23,42 @@ const formSchema = z.object({
 });
 
 export default function CheckoutPage() {
-  const { user } = useAuth();
+  const { user, isUserLoading } = useUser();
   const { cartItems, cartTotal, clearCart } = useCart();
   const router = useRouter();
   const { toast } = useToast();
 
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
-    defaultValues: { name: user?.name || '', address: '', city: '', zip: '' },
+    defaultValues: { name: user?.displayName || '', address: '', city: '', zip: '' },
   });
+  
+  useEffect(() => {
+    if (!isUserLoading && !user) {
+      toast({
+        title: 'Authentication Required',
+        description: 'You must be logged in to proceed to checkout.',
+        variant: 'destructive',
+      });
+      router.push('/login');
+    }
+  }, [user, isUserLoading, router, toast]);
 
   useEffect(() => {
     if (cartItems.length === 0) {
       router.push('/products');
     }
   }, [cartItems, router]);
+
+  useEffect(() => {
+    if (user) {
+      form.setValue('name', user.displayName || '');
+    }
+  }, [user, form]);
+
+  if (isUserLoading || !user) {
+    return <div className="container mx-auto px-4 py-8 text-center">Loading...</div>;
+  }
 
   if (cartItems.length === 0) {
     return null;
@@ -57,7 +78,7 @@ export default function CheckoutPage() {
 
   return (
     <div className="container mx-auto px-4 py-8">
-      <h1 className="text-4xl font-headline font-bold mb-8 text-center">Checkout</h1>
+      <h1 className="text-4xl font.headline font-bold mb-8 text-center">Checkout</h1>
       <div className="grid md:grid-cols-2 gap-8">
         <div>
           <Card>

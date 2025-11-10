@@ -1,10 +1,10 @@
 import type { Metadata } from 'next';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
-import { AuthProvider } from '@/context/AuthContext';
 import { CartProvider } from '@/context/CartProvider';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { FirebaseClientProvider } from '@/firebase';
 
 export const metadata: Metadata = {
   title: 'ShopWave',
@@ -24,7 +24,7 @@ export default function RootLayout({
         <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet" />
       </head>
       <body className="font-body antialiased">
-        <AuthProvider>
+        <FirebaseClientProvider>
           <CartProvider>
             <div className="relative flex min-h-screen flex-col">
               <Header />
@@ -33,7 +33,7 @@ export default function RootLayout({
             </div>
             <Toaster />
           </CartProvider>
-        </AuthProvider>
+        </FirebaseClientProvider>
       </body>
     </html>
   );

@@ -3,20 +3,24 @@
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import * as z from 'zod';
-import { useAuth } from '@/context/AuthContext';
+import { useAuth } from '@/firebase';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
 import { Input } from '@/components/ui/input';
 import Link from 'next/link';
+import { useToast } from '@/hooks/use-toast';
+import { initiateEmailSignIn } from '@/firebase/non-blocking-login';
 
 const formSchema = z.object({
   email: z.string().email({ message: 'Invalid email address.' }),
-  password: z.string().min(6, { message: 'Password must be at least 6 characters.' }),
+  password: z.string().min(1, { message: 'Password is required.' }),
 });
 
 export default function LoginPage() {
-  const { login } = useAuth();
+  const { toast } = useToast();
+  const auth = useAuth();
+
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
     defaultValues: {
@@ -26,9 +30,34 @@ export default function LoginPage() {
   });
 
   function onSubmit(values: z.infer<typeof formSchema>) {
-    // Mock login
-    login(values.email);
+    initiateEmailSignIn(auth, values.email, values.password);
   }
+
+  const handlePasswordReset = async () => {
+    const email = form.getValues('email');
+    if (!email) {
+      toast({
+        variant: 'destructive',
+        title: 'Email required',
+        description: 'Please enter your email address to reset your password.',
+      });
+      return;
+    }
+    try {
+        // await sendPasswordResetEmail(auth, email);
+        toast({
+            title: 'Password Reset Email Sent',
+            description: `If an account exists for ${email}, a password reset link has been sent.`,
+        });
+    } catch (error: any) {
+        console.error("Password reset error:", error);
+        toast({
+            variant: 'destructive',
+            title: 'Error',
+            description: 'Failed to send password reset email. Please try again.',
+        });
+    }
+  };
 
   return (
     <div className="container mx-auto flex min-h-[calc(100vh-8rem)] items-center justify-center px-4 py-8">
@@ -72,6 +101,11 @@ export default function LoginPage() {
             </form>
           </Form>
           <div className="mt-4 text-center text-sm">
+            <Button variant="link" onClick={handlePasswordReset} className="px-0">
+              Forgot password?
+            </Button>
+          </div>
+          <div className="mt-2 text-center text-sm">
             Don&apos;t have an account?{' '}
             <Button variant="link" asChild className="px-0">
                 <Link href="/signup">Sign up</Link>

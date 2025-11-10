@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { LogIn, LogOut, Menu, ShoppingCart, User as UserIcon } from 'lucide-react';
-import { useAuth } from '@/context/AuthContext';
+import { useUser, useAuth as useFirebaseAuth } from '@/firebase';
 import { useCart } from '@/context/CartProvider';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger, SheetClose } from '@/components/ui/sheet';
@@ -17,6 +17,9 @@ import {
 import CartSheet from './CartSheet';
 import Logo from './Logo';
 import Search from './Search';
+import { signOut } from 'firebase/auth';
+import { useToast } from '@/hooks/use-toast';
+import { useRouter } from 'next/navigation';
 
 const navLinks = [
   { href: '/products/category/Electronics', label: 'Electronics' },
@@ -31,7 +34,28 @@ const moreLinks = [
 ]
 
 export default function Header() {
-  const { user, logout } = useAuth();
+  const { user } = useUser();
+  const auth = useFirebaseAuth();
+  const { toast } = useToast();
+  const router = useRouter();
+
+  const handleLogout = async () => {
+    try {
+      await signOut(auth);
+      toast({
+        title: 'Logged Out',
+        description: 'You have been successfully logged out.',
+      });
+      router.push('/');
+    } catch (error) {
+      toast({
+        variant: 'destructive',
+        title: 'Logout Failed',
+        description: 'There was an error logging you out. Please try again.',
+      });
+    }
+  };
+
   const { totalItems } = useCart();
 
   return (
@@ -124,7 +148,7 @@ export default function Header() {
                 <>
                   <DropdownMenuLabel>
                     <div className="font-normal">
-                      <p className="text-sm font-medium leading-none">{user.name}</p>
+                      <p className="text-sm font-medium leading-none">{user.displayName || 'User'}</p>
                       <p className="text-xs leading-none text-muted-foreground">{user.email}</p>
                     </div>
                   </DropdownMenuLabel>
@@ -135,7 +159,7 @@ export default function Header() {
                       <span>Profile</span>
                     </Link>
                   </DropdownMenuItem>
-                  <DropdownMenuItem onClick={logout}>
+                  <DropdownMenuItem onClick={handleLogout}>
                     <LogOut className="mr-2 h-4 w-4" />
                     <span>Log out</span>
                   </DropdownMenuItem>

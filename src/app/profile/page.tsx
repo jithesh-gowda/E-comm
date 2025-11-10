@@ -1,6 +1,6 @@
 'use client';
 
-import { useAuth } from '@/context/AuthContext';
+import { useUser } from '@/firebase';
 import { getOrdersByUserId } from '@/lib/data';
 import type { Order } from '@/lib/definitions';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -10,23 +10,23 @@ import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 
 export default function ProfilePage() {
-  const { user } = useAuth();
+  const { user, isUserLoading } = useUser();
   const router = useRouter();
   const [orders, setOrders] = useState<Order[]>([]);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    if (!user) {
+    if (!isUserLoading && !user) {
       router.push('/login');
-    } else {
-      getOrdersByUserId(user.id).then(userOrders => {
+    } else if (user) {
+      getOrdersByUserId(user.uid).then(userOrders => {
         setOrders(userOrders);
         setLoading(false);
       });
     }
-  }, [user, router]);
+  }, [user, isUserLoading, router]);
 
-  if (loading) {
+  if (isUserLoading || loading) {
     return <div className="container mx-auto px-4 py-8 text-center">Loading profile...</div>;
   }
   
@@ -47,7 +47,7 @@ export default function ProfilePage() {
             <CardContent className="space-y-4">
               <div>
                 <p className="text-sm font-medium text-muted-foreground">Name</p>
-                <p className="font-semibold">{user.name}</p>
+                <p className="font-semibold">{user.displayName || 'N/A'}</p>
               </div>
               <div>
                 <p className="text-sm font-medium text-muted-foreground">Email</p>
