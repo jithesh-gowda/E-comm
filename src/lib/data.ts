@@ -126,6 +126,15 @@ const products: Product[] = [
     imageIds: ['prod15-img1'],
     category: 'Electronics',
   },
+  {
+    id: '16',
+    name: 'Mobile Phone X',
+    description: 'A powerful and sleek mobile phone with a stunning display and advanced camera features.',
+    price: 799.99,
+    imageIds: ['prod16-img1'],
+    category: 'Electronics',
+    featured: true,
+  },
 ];
 
 
