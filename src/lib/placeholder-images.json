@@ -147,13 +147,13 @@
     {
       "id": "prod22-img1",
       "description": "A bowl of classic potato chips.",
-      "imageUrl": "https://images.unsplash.com/photo-1528751014936-863e6e7a319c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwb3RhdG8lMjBjaGlwc3xlbnwwfHx8fDE3NjI3NDYwMTV8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1528751014936-863e6e7a319c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwb3RhdG8lMjBjaGlwc3xlbnwwfHx8fDE3NjI3NDYwMTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "potato chips"
     },
     {
       "id": "prod23-img1",
       "description": "A bowl of instant noodles.",
-      "imageUrl": "https://images.unsplash.com/photo-1681136851377-420455dd3f98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxpbnN0YW50JTIwbm9vZGxlc3xlbnwwfHx8fDE3NjI2Nzg3ODJ8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1681136851377-420455dd3f98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxpbnN0YW50JTIwbm9vZGxlc3xlbnwwfHx8fDE3NjI2Nzg3ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "instant noodles"
     },
     {
@@ -165,7 +165,7 @@
     {
       "id": "prod25-img1",
       "description": "A loaf of artisan sourdough bread.",
-      "imageUrl": "https://images.unsplash.com/photo-1597604391235-a7429b4b350c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb3VyZG91Z2glMjBicmVhZHxlbnwwfHx8fDE3NjI2NTMyNzF8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1597604391235-a7429b4b350c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb3VyZG91Z2glMjBicmVhZHxlbnwwfHx8fDE3NjI2NTMyNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sourdough bread"
     },
     {
@@ -219,7 +219,7 @@
     {
       "id": "prod34-img1",
       "description": "A professional cycling helmet on a dark background.",
-      "imageUrl": "https://images.unsplash.com/photo-1598288079533-3c9c0acab811?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjeWNsaW5nJTIwaGVsbWV0fGVufDB8fHx8MTc2ODUwMjY0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1590093105704-fddd246ab64f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMXx8cHJvJTIwY3ljbGluZyUyMGhlbG1ldHxlbnwwfHx8fDE3NjI3NjMwMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "cycling helmet"
     },
     {
