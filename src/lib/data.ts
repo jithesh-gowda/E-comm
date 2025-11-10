@@ -101,6 +101,31 @@ const products: Product[] = [
     imageIds: ['prod12-img1'],
     category: 'Accessories',
   },
+  {
+    id: '13',
+    name: 'Smartphone Pro',
+    description: 'The latest smartphone with a stunning display and a powerful camera system to capture your moments.',
+    price: 999.99,
+    imageIds: ['prod13-img1'],
+    category: 'Electronics',
+    featured: true,
+  },
+  {
+    id: '14',
+    name: 'Laptop Ultra',
+    description: 'A thin and light laptop with all-day battery life, perfect for work and entertainment on the go.',
+    price: 1299.99,
+    imageIds: ['prod14-img1'],
+    category: 'Electronics',
+  },
+  {
+    id: '15',
+    name: 'Tablet Lite',
+    description: 'A versatile tablet for reading, browsing, and watching videos. Crisp display and long battery life.',
+    price: 329.99,
+    imageIds: ['prod15-img1'],
+    category: 'Electronics',
+  },
 ];
 
 
