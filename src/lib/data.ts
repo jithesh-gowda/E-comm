@@ -74,7 +74,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'Electronics',
     subcategory: 'Other Gadgets',
-    images: ['https://images.unsplash.com/photo-1641661539903-3f47096b462a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkcm9uZSUyMGZseWluZ3xlbnwwfHx8fDE3NjI3NDAxMDF8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1641661539903-3f47096b462a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkcm9uZSUyMGZseWluZ3xlbnwwfHx8fDE3NjI3NDAxMDF8MA&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Camera': '4K', 'Flight Time': '30 mins', 'Range': '5 km' },
     rating: 4.7,
     stock: 45,
@@ -154,7 +154,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'Grocery',
     subcategory: 'Staples',
-    images: ['https://images.unsplash.com/photo-1673158190671-cd4e3baffbec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxicm93biUyMHJpY2V8ZW58MHx8fHwxNzYyNzE0MjE3fDA&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1673158190671-cd4e3baffbec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxicm93biUyMHJpY2V8ZW58MHx8fHwxNzYyNzE0MjE3fDA&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Weight': '2kg', 'Type': 'Long grain', 'Brand': 'Nature\'s Best' },
     rating: 4.9,
     stock: 300,
@@ -167,7 +167,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'Grocery',
     subcategory: 'Staples',
-    images: ['https://images.unsplash.com/photo-1738717201678-412395e65b36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmbG91ciUyMGJhZ3xlbnwwfHx8fDE3NjI2OTg1MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1738717201678-412395e65b36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmbG91ciUyMGJhZ3xlbnwwfHx8fDE3NjI2OTg1MTZ8MA&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Weight': '1kg', 'Brand': 'Baker\'s Choice', 'Shelf Life': '12 months' },
     rating: 4.7,
     stock: 500,
@@ -180,7 +180,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'Grocery',
     subcategory: 'Vegetables & Fruits',
-    images: ['https://images.unsplash.com/photo-1601275868165-52f3460a191c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmcmVzaCUyMGFwcGxlc3xlbnwwfHx8fDE3NjI2NTUwMjF8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1601275868165-52f3460a191c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmcmVzaCUyMGFwcGxlc3xlbnwwfHx8fDE3NjI2NTUwMjF8MA&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Weight': '1kg', 'Variety': 'Gala', 'Origin': 'Local' },
     rating: 4.8,
     stock: 150,
@@ -193,7 +193,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'Grocery',
     subcategory: 'Vegetables & Fruits',
-    images: ['https://images.unsplash.com/photo-1741515042603-70545daeb0c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxvcmdhbmljJTIwc3BpbmFjaHxlbnwwfHx8fDE3NjI3NjIwMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1741515042603-70545daeb0c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxvcmdhbmljJTIwc3BpbmFjaHxlbnwwfHx8fDE3NjI3NjIwMjZ8MA&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Weight': '250g', 'Certification': 'USDA Organic', 'Brand': 'Green Fields' },
     rating: 4.9,
     stock: 200,
@@ -206,7 +206,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'Grocery',
     subcategory: 'Household Essentials',
-    images: ['https://images.unsplash.com/photo-1624372635277-283042097f31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsYXVuZHJ5JTIwZGV0ZXJnZW50fGVufDB8fHx8MTc2MjY3MzIxMXww&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1624372635277-283042097f31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsYXVuZHJ5JTIwZGV0ZXJnZW50fGVufDB8fHx8MTc2MjY3MzIxMXww&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Volume': '2L', 'Scent': 'Fresh Linen', 'Loads': '100' },
     rating: 4.6,
     stock: 100,
@@ -219,7 +219,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'Grocery',
     subcategory: 'Packaged Foods',
-    images: ['https://images.unsplash.com/photo-1528751014936-863e6e7a319c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwb3RhdG8lMjBjaGlwc3xlbnwwfHx8fDE3NjI3NDYwMTV8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1528751014936-863e6e7a319c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwb3RhdG8lMjBjaGlwc3xlbnwwfHx8fDE3NjI3NDYwMTV8MA&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Weight': '150g', 'Brand': 'SnackCo', 'Flavor': 'Salted' },
     rating: 4.4,
     stock: 400,
@@ -232,7 +232,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'Grocery',
     subcategory: 'Packaged Foods',
-    images: ['https://images.unsplash.com/photo-1681136851377-420455dd3f98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxpbnN0YW50JTIwbm9vZGxlc3xlbnwwfHx8fDE3NjI2Nzg3ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1681136851377-420455dd3f98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxpbnN0YW50JTIwbm9vZGxlc3xlbnwwfHx8fDE3NjI2Nzg3ODJ8MA&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Flavor': 'Chicken', 'Weight': '85g', 'Brand': 'QuickNoods' },
     rating: 4.2,
     stock: 800,
@@ -245,7 +245,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'Grocery',
     subcategory: 'Dairy & Bakery',
-    images: ['https://images.unsplash.com/photo-1607292819104-c54624be6bc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtaWxrJTIwY2FydG9ufGVufDB8fHx8MTc2MjY3MDU2N3ww&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1607292819104-c54624be6bc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtaWxrJTIwY2FydG9ufGVufDB8fHx8MTc2MjY3MDU2N3ww&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Volume': '1L', 'Type': 'Whole Milk', 'Brand': 'FarmFresh' },
     rating: 4.8,
     stock: 250,
@@ -258,7 +258,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'Grocery',
     subcategory: 'Dairy & Bakery',
-    images: ['https://images.unsplash.com/photo-1597604391235-a7429b4b350c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb3VyZG91Z2glMjBicmVhZHxlbnwwfHx8fDE3NjI2NTMyNzF8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1597604391235-a7429b4b350c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb3VyZG91Z2glMjBicmVhZHxlbnwwfHx8fDE3NjI2NTMyNzF8MA&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Weight': '750g', 'Type': 'Sourdough', 'Bakery': 'The Artisan Bakehouse' },
     rating: 4.9,
     stock: 50,
@@ -299,7 +299,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'Medicines',
     subcategory: 'Medical Devices',
-    images: ['https://images.unsplash.com/photo-1620955623393-0be96a843a2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxibG9vZCUyMHByZXNzdXJlJTIwbW9uaXRvcnxlbnwwfHx8fDE3Njg1MDIzNTF8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1620955623393-0be96a843a2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxibG9vZCUyMHByZXNzdXJlJTIwbW9uaXRvcnxlbnwwfHx8fDE3Njg1MDIzNTF8MA&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Display': 'LCD Digital', 'Memory': '90 readings', 'Power': 'Battery/Adapter', 'Warranty': '2 years' },
     rating: 4.6,
     stock: 80,
@@ -312,7 +312,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'Medicines',
     subcategory: 'Personal Care & Hygiene',
-    images: ['https://images.unsplash.com/photo-1584821499596-3d23912f8544?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYW5kJTIwc2FuaXRpemVyfGVufDB8fHx8MTc2ODUwMjM5Nnww&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1584821499596-3d23912f8544?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYW5kJTIwc2FuaXRpemVyfGVufDB8fHx8MTc2ODUwMjM5Nnww&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Volume': '8 fl oz (236ml)', 'Active Ingredient': 'Ethyl Alcohol 70%', 'Features': 'With Aloe & Vitamin E' },
     rating: 4.7,
     stock: 500,
@@ -325,7 +325,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'Medicines',
     subcategory: 'Baby Care & Essentials',
-    images: ['https://images.unsplash.com/photo-1604334544321-b51684c483ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWJ5JTIwZGlhcGVyc3xlbnwwfHx8fDE3Njg1MDI0NDB8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1604334544321-b51684c483ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWJ5JTIwZGlhcGVyc3xlbnwwfHx8fDE3Njg1MDI0NDB8MA&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Size': '4', 'Count': '120', 'Features': 'Hypoallergenic, Fragrance-Free' },
     rating: 4.9,
     stock: 100,
@@ -340,7 +340,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'Sports',
     subcategory: 'Sports Equipment',
-    images: ['https://images.unsplash.com/photo-1758791184255-411236a49346?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9mZmVzaW9uYWwlMjBjcmlja2V0JTIwYmF0fGVufDB8fHx8MTc2Mjc2MzEzN3ww&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1758791184255-411236a49346?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9mZmVzaW9uYWwlMjBjcmlja2V0JTIwYmF0fGVufDB8fHx8MTc2Mjc2MzEzN3ww&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Material': 'Grade 1 English Willow', 'Weight': '1.2kg', 'Handle': 'Cane Handle', 'Grip': 'Textured Rubber' },
     rating: 4.9,
     stock: 40,
@@ -353,7 +353,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'Sports',
     subcategory: 'Fitness & Gym Gear',
-    images: ['https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHwlMjB5b2dhJTIwbWF0fGVufDB8fHx8MTc2Mjc2MzMzN3ww&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHwlMjB5b2dhJTIwbWF0fGVufDB8fHx8MTc2Mjc2MzMzN3ww&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Material': 'TPE (Eco-Friendly)', 'Thickness': '6mm', 'Dimensions': '72" x 24"' },
     rating: 4.8,
     stock: 150,
@@ -366,7 +366,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'Sports',
     subcategory: 'Outdoor & Camping',
-    images: ['https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYW1waW5nJTIwdGVudHxlbnwwfHx8fDE3Njg1MDI1OTN8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYW1waW5nJTIwdGVudHxlbnwwfHx8fDE3Njg1MDI1OTN8MA&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Capacity': '2 Person', 'Weather Resistance': 'Waterproof', 'Weight': '2.5kg' },
     rating: 4.7,
     stock: 60,
@@ -379,7 +379,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'Sports',
     subcategory: 'Cycling Accessories',
-    images: ['https://images.unsplash.com/photo-1590093105704-fddd246ab64f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMXx8cHJvJTIwY3ljbGluZyUyMGhlbG1ldHxlbnwwfHx8fDE3NjI3NjMwMzd8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1590093105704-fddd246ab64f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMXx8cHJvJTIwY3ljbGluZyUyMGhlbG1ldHxlbnwwfHx8fDE3NjI3NjMwMzd8MA&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Size': 'Medium', 'Ventilation': '22 Vents', 'Weight': '250g' },
     rating: 4.8,
     stock: 90,
@@ -405,7 +405,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'Sports',
     subcategory: 'Sportswear & Shoes',
-    images: ['https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxydW5uaW5nJTIwc2hvZXxlbnwwfHx8fDE3NjI3MjM3MDl8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxydW5uaW5nJTIwc2hvZXxlbnwwfHx8fDE3NjI3MjM3MDl8MA&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Type': 'Neutral', 'Cushioning': 'Medium', 'Weight': '280g' },
     rating: 4.7,
     stock: 110,
@@ -433,7 +433,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'More',
     subcategory: 'Home Goods',
-    images: ['https://images.unsplash.com/photo-1738520420636-a1591b84723e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxlbGVjdHJpYyUyMGtldHRsZXxlbnwwfHx8fDE3NjI3NjEwMDJ8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1738520420636-a1591b84723e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxlbGVjdHJpYyUyMGtldHRsZXxlbnwwfHx8fDE3NjI3NjEwMDJ8MA&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Capacity': '1.7L', 'Material': 'Stainless Steel', 'Power': '1500W' },
     rating: 4.5,
     stock: 150,
@@ -459,7 +459,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'More',
     subcategory: 'Home Decor',
-    images: ['https://images.unsplash.com/photo-1686560357781-a4c9229a22e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdWNjdWxlbnQlMjBwbGFudHN8ZW58MHx8fHwxNzYyNzYxMDAyfDA&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1686560357781-a4c9229a22e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdWNjdWxlbnQlMjBwbGFudHN8ZW58MHx8fHwxNzYyNzYxMDAyfDA&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Quantity': '3 Plants', 'Pot Material': 'Ceramic', 'Maintenance': 'Low' },
     rating: 4.8,
     stock: 80,
@@ -473,7 +473,7 @@ const products: Product[] = [
     currency: 'USD',
     category: 'More',
     subcategory: 'Home Goods',
-    images: ['https://images.unsplash.com/photo-1593369196682-6d8ec9ff3ae0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb2ZmZWUlMjBtYWtlcnxlbnwwfHx8fDE3NjI3MzQxNDF8MA&ixlibrb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1593369196682-6d8ec9ff3ae0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb2ZmZWUlMjBtYWtlcnxlbnwwfHx8fDE3NjI3MzQxNDF8MA&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Capacity': '12 Cups', 'Carafe': 'Thermal', 'Programmable': 'Yes' },
     rating: 4.6,
     stock: 65,
@@ -486,20 +486,12 @@ const products: Product[] = [
     currency: 'USD',
     category: 'More',
     subcategory: 'Accessories',
-    images: ['https://images.unsplash.com/photo-1602143407151-7111542de6e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3YXRlciUyMGJvdHRsZXxlbnwwfHx8fDE3NjI2NTYxNjh8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+    images: ['https://images.unsplash.com/photo-1602143407151-7111542de6e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3YXRlciUyMGJvdHRsZXxlbnwwfHx8fDE3NjI2NTYxNjh8MA&ixlib-rb-4.1.0&q=80&w=1080'],
     specifications: { 'Capacity': '32 oz', 'Material': 'Stainless Steel', 'Insulation': 'Double Wall' },
     rating: 4.9,
     stock: 200,
   }
 ];
-
-
-const electronicsCategories = ['Phones', 'Electronic Accessories', 'Laptops', 'Other Gadgets'];
-const groceryCategories = ['Staples', 'Vegetables & Fruits', 'Household Essentials', 'Packaged Foods', 'Dairy & Bakery'];
-const medicinesCategories = ['Over-the-Counter', 'Health & Wellness', 'Medical Devices', 'Personal Care & Hygiene', 'Baby Care & Essentials'];
-const sportsCategories = ['Sports Equipment', 'Sportswear & Shoes', 'Fitness & Gym Gear', 'Outdoor & Camping', 'Cycling Accessories'];
-const moreCategories = ['Accessories', 'Home Goods', 'Furniture', 'Home Decor'];
-
 
 const orders: Order[] = [
     {
@@ -508,7 +500,7 @@ const orders: Order[] = [
         status: 'Delivered',
         total: 289.98,
         items: [
-            { id: '1', name: 'Wireless Headphones', price: 199.99, quantity: 1, image: 'https://images.unsplash.com/photo-1590658268037-6bf12165a8df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3aXJlbGVzcyUyMGhlYWRwaG9uZXN8ZW58MHx8fHwxNzYyNzQzMTM3fDA&ixlib=rb-4.1.0&q=80&w=1080' },
+            { id: '1', name: 'Wireless Headphones', price: 199.99, quantity: 1, image: 'https://images.unsplash.com/photo-1590658268037-6bf12165a8df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3aXJlbGVzcyUyMGhlYWRwaG9uZXN8ZW58MHx8fHwxNzYyNzQzMTM3fDA&ixlibrb-4.1.0&q=80&w=1080' },
             { id: '2', name: 'Modern Backpack', price: 89.99, quantity: 1, image: 'https://images.unsplash.com/photo-1762343950046-b1167a2d39a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2Rlcm4lMjBiYWNrcGFja3xlbnwwfHx8fDE3NjI3MTAyNTV8MA&ixlibrb-4.1.0&q=80&w=1080' },
         ],
     },
@@ -518,7 +510,7 @@ const orders: Order[] = [
         status: 'Shipped',
         total: 249.99,
         items: [
-            { id: '3', name: 'Smart Watch', price: 249.99, quantity: 1, image: 'https://images.unsplash.com/photo-1546868871-7041f2a55e12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzbWFydCUyMHdhdGNofGVufDB8fHx8MTc2MjcwOTQxN3ww&ixlib=rb-4.1.0&q=80&w=1080' },
+            { id: '3', name: 'Smart Watch', price: 249.99, quantity: 1, image: 'https://images.unsplash.com/photo-1546868871-7041f2a55e12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzbWFydCUyMHdhdGNofGVufDB8fHx8MTc2MjcwOTQxN3ww&ixlib-rb-4.1.0&q=80&w=1080' },
         ],
     },
     {
@@ -527,8 +519,8 @@ const orders: Order[] = [
         status: 'Pending',
         total: 109.98,
         items: [
-            { id: '4', name: 'Electric Kettle', price: 49.99, quantity: 1, image: 'https://images.unsplash.com/photo-1738520420636-a1591b84723e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxlbGVjdHJpYyUyMGtldHRsZXxlbnwwfHx8fDE3NjI3NjEwMDJ8MA&ixlib=rb-4.1.0&q=80&w=1080' },
-            { id: '5', name: 'Bluetooth Speaker', price: 79.99, quantity: 1, image: 'https://images.unsplash.com/photo-1594501432907-91214bfdd928?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxibHVldG9vdGglMjBzcGVha2VyfGVufDB8fHx8MTc2Mjc0NTc5M3ww&ixlib=rb-4.1.0&q=80&w=1080' },
+            { id: '4', name: 'Electric Kettle', price: 49.99, quantity: 1, image: 'https://images.unsplash.com/photo-1738520420636-a1591b84723e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxlbGVjdHJpYyUyMGtldHRsZXxlbnwwfHx8fDE3NjI3NjEwMDJ8MA&ixlib-rb-4.1.0&q=80&w=1080' },
+            { id: '5', name: 'Bluetooth Speaker', price: 79.99, quantity: 1, image: 'https://images.unsplash.com/photo-1594501432907-91214bfdd928?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxibHVldG9vdGglMjBzcGVha2VyfGVufDB8fHx8MTc2Mjc0NTc5M3ww&ixlib-rb-4.1.0&q=80&w=1080' },
         ],
     },
 ];
@@ -539,35 +531,7 @@ export const getProducts = async (page = 1, limit = 8, category?: string, query?
     let filteredProducts = products;
 
     if (category) {
-        const lowerCategory = category.toLowerCase();
-        let categoriesToFilter: string[] = [];
-        switch (lowerCategory) {
-            case 'electronics':
-                categoriesToFilter = electronicsCategories;
-                break;
-            case 'grocery':
-                categoriesToFilter = groceryCategories;
-                break;
-            case 'medicines':
-                categoriesToFilter = medicinesCategories;
-                break;
-            case 'sports':
-                categoriesToFilter = sportsCategories;
-                break;
-            case 'more':
-                categoriesToFilter = moreCategories;
-                break;
-            default:
-                // This will handle specific subcategory pages
-                categoriesToFilter = [category];
-                break;
-        }
-
-        if (categoriesToFilter.length > 1) { // It's a main category
-            filteredProducts = products.filter(p => categoriesToFilter.map(c => c.toLowerCase()).includes(p.category.toLowerCase()));
-        } else { // It's a sub-category or a direct match
-            filteredProducts = products.filter(p => p.category.toLowerCase() === lowerCategory);
-        }
+        filteredProducts = products.filter(p => p.category.toLowerCase() === category.toLowerCase());
     }
     
     if (query) {
@@ -586,30 +550,7 @@ export const getProducts = async (page = 1, limit = 8, category?: string, query?
 
 export const getProductsByCategory = async (category: string): Promise<Product[]> => {
     await new Promise(resolve => setTimeout(resolve, 500));
-    const lowerCategory = category.toLowerCase();
-
-    let categoriesToFilter: string[] = [];
-    switch (lowerCategory) {
-        case 'electronics':
-            categoriesToFilter = electronicsCategories;
-            break;
-        case 'grocery':
-            categoriesToFilter = groceryCategories;
-            break;
-        case 'medicines':
-            categoriesToFilter = medicinesCategories;
-            break;
-        case 'sports':
-            categoriesToFilter = sportsCategories;
-            break;
-        case 'more':
-            categoriesToFilter = moreCategories;
-            break;
-        default:
-             // This will handle specific subcategory pages
-            return products.filter(p => p.category.toLowerCase() === lowerCategory);
-    }
-    return products.filter(p => categoriesToFilter.map(c => c.toLowerCase()).includes(p.category.toLowerCase()));
+    return products.filter(p => p.category.toLowerCase() === category.toLowerCase());
 };
 
 export const getAllProducts = async (): Promise<Product[]> => {
@@ -630,33 +571,7 @@ export const getProductById = async (id: string): Promise<Product | undefined> =
 export const getProductCount = async (category?: string, query?: string): Promise<number> => {
     let filteredProducts = products;
     if (category) {
-        const lowerCategory = category.toLowerCase();
-         let categoriesToFilter: string[] = [];
-        switch (lowerCategory) {
-            case 'electronics':
-                categoriesToFilter = electronicsCategories;
-                break;
-            case 'grocery':
-                categoriesToFilter = groceryCategories;
-                break;
-            case 'medicines':
-                categoriesToFilter = medicinesCategories;
-                break;
-            case 'sports':
-                categoriesToFilter = sportsCategories;
-                break;
-            case 'more':
-                categoriesToFilter = moreCategories;
-                break;
-            default:
-                categoriesToFilter = [category];
-                break;
-        }
-         if (categoriesToFilter.length > 1) { // It's a main category
-            filteredProducts = products.filter(p => categoriesToFilter.map(c => c.toLowerCase()).includes(p.category.toLowerCase()));
-        } else { // It's a sub-category or a direct match
-            filteredProducts = products.filter(p => p.category.toLowerCase() === lowerCategory);
-        }
+        filteredProducts = products.filter(p => p.category.toLowerCase() === category.toLowerCase());
     }
     if (query) {
         const lowerQuery = query.toLowerCase();

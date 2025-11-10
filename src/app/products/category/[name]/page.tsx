@@ -4,7 +4,6 @@ import ProductCard from '@/components/ProductCard';
 export default async function CategoryPage({ params }: { params: { name: string } }) {
   const categoryName = decodeURIComponent(params.name);
   const products = await getProductsByCategory(categoryName);
-  const totalProducts = await getProductCount(categoryName);
 
   return (
     <div className="container mx-auto px-4 py-8">

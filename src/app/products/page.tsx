@@ -41,7 +41,7 @@ export default async function ProductsPage({
         </>
       ) : (
         <div className="text-center py-16">
-            <p className="text-lg text-muted-foreground">{query ? `No products found for "${query}".` : 'No products found in this category.'}</p>
+            <p className="text-lg text-muted-foreground">{query ? `No products found for "${query}".` : 'No products found.'}</p>
         </div>
       )}
     </div>
