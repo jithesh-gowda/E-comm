@@ -10,23 +10,34 @@ export default async function ProductsPage({
   searchParams: { [key: string]: string | string[] | undefined };
 }) {
   const page = searchParams['page'] ? Number(searchParams['page']) : 1;
+  const category = searchParams['category'] as string | undefined;
   const limit = PRODUCTS_PER_PAGE;
   
-  const products = await getProducts(page, limit);
-  const totalProducts = await getProductCount();
+  const products = await getProducts(page, limit, category);
+  const totalProducts = await getProductCount(category);
 
   const hasNextPage = (page * limit) < totalProducts;
   const hasPrevPage = page > 1;
 
+  const pageTitle = category ? decodeURIComponent(category) : 'All Products';
+
   return (
     <div className="container mx-auto px-4 py-8">
-      <h1 className="text-4xl font-headline font-bold mb-8 text-center">Our Products</h1>
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
-        {products.map(product => (
-          <ProductCard key={product.id} product={product} />
-        ))}
-      </div>
-      <PaginationControls hasNextPage={hasNextPage} hasPrevPage={hasPrevPage} />
+      <h1 className="text-4xl font-headline font-bold mb-8 text-center">{pageTitle}</h1>
+      {products.length > 0 ? (
+        <>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                {products.map(product => (
+                <ProductCard key={product.id} product={product} />
+                ))}
+            </div>
+            <PaginationControls hasNextPage={hasNextPage} hasPrevPage={hasPrevPage} />
+        </>
+      ) : (
+        <div className="text-center py-16">
+            <p className="text-lg text-muted-foreground">No products found in this category.</p>
+        </div>
+      )}
     </div>
   );
 }

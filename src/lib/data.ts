@@ -83,7 +83,7 @@ const products: Product[] = [
     description: 'Achieve your personal best with these lightweight and responsive running shoes, designed for maximum comfort and performance.',
     price: 149.99,
     imageIds: ['prod10-img1'],
-    category: 'Apparel',
+    category: 'Sports',
   },
   {
     id: '11',
@@ -243,11 +243,20 @@ const orders: Order[] = [
 ];
 
 // Simulate API calls
-export const getProducts = async (page = 1, limit = 8): Promise<Product[]> => {
-  await new Promise(resolve => setTimeout(resolve, 500));
-  const start = (page - 1) * limit;
-  const end = start + limit;
-  return products.slice(start, end);
+export const getProducts = async (page = 1, limit = 8, category?: string): Promise<Product[]> => {
+    await new Promise(resolve => setTimeout(resolve, 500));
+    let filteredProducts = products;
+    if (category) {
+      filteredProducts = products.filter(p => p.category === category);
+    }
+    const start = (page - 1) * limit;
+    const end = start + limit;
+    return filteredProducts.slice(start, end);
+};
+
+export const getProductsByCategory = async (category: string): Promise<Product[]> => {
+    await new Promise(resolve => setTimeout(resolve, 500));
+    return products.filter(p => p.category.toLowerCase() === category.toLowerCase());
 };
 
 export const getAllProducts = async (): Promise<Product[]> => {
@@ -260,7 +269,10 @@ export const getProductById = async (id: string): Promise<Product | undefined> =
   return products.find(p => p.id === id);
 };
 
-export const getProductCount = async (): Promise<number> => {
+export const getProductCount = async (category?: string): Promise<number> => {
+    if (category) {
+        return products.filter(p => p.category === category).length;
+    }
     return products.length;
 }
 

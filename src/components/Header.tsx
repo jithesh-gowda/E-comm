@@ -19,10 +19,10 @@ import Logo from './Logo';
 import { Input } from './ui/input';
 
 const navLinks = [
-  { href: '/products?category=Electronics', label: 'Electronics' },
-  { href: '/products?category=Grocery', label: 'Grocery' },
-  { href: '/products?category=Medicines', label: 'Medicines' },
-  { href: '/products?category=Sports', label: 'Sports' },
+  { href: '/products/category/Electronics', label: 'Electronics' },
+  { href: '/products/category/Grocery', label: 'Grocery' },
+  { href: '/products/category/Medicines', label: 'Medicines' },
+  { href: '/products/category/Sports', label: 'Sports' },
 ];
 
 const moreLinks = [
