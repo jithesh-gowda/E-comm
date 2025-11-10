@@ -1,0 +1,138 @@
+/**
+ * @fileOverview Firestore Security Rules for ShopWave e-commerce application.
+ *
+ * Core Philosophy:
+ * This ruleset enforces a strict user-ownership model for user profiles, orders, and cart items.
+ * Products are publicly readable.
+ *
+ * Data Structure:
+ * - /users/{userId}: Stores user profile information.
+ * - /products/{productId}: Stores product catalog information.
+ * - /users/{userId}/orders/{orderId}: Stores order information for a specific user.
+ * - /users/{userId}/cart_items/{cartItemId}: Stores cart items for a specific user.
+ *
+ * Key Security Decisions:
+ * - Users can only access their own profile data, orders, and cart items.
+ * - Products are publicly readable.
+ * - Listing of user profiles is disallowed for privacy.
+ * - Relational integrity is enforced on create and update operations for user-owned resources.
+ *
+ * Denormalization for Authorization:
+ * - The userId is denormalized into each order and cart item document under the /users/{userId} path.
+ *   This eliminates the need to fetch parent document data to determine authorization, simplifying security rules.
+ */
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    /**
+     * @description Controls access to user profile information.
+     * @path /users/{userId}
+     * @allow (create) User with ID 'user123' can create their own profile.
+     *   Request: { auth: { uid: 'user123' }, resource: { data: { id: 'user123', username: 'TestUser', email: 'test@example.com', createdAt: '2024-01-01T00:00:00Z', isVerified: false } } }
+     * @allow (get, update, delete) User with ID 'user123' can read, update and delete their profile.
+     *   Request: { auth: { uid: 'user123' } }
+     * @deny (create) User with ID 'user456' cannot create a profile with ID 'user123'.
+     *   Request: { auth: { uid: 'user456' }, resource: { data: { id: 'user123', username: 'TestUser', email: 'test@example.com', createdAt: '2024-01-01T00:00:00Z', isVerified: false } } }
+     * @deny (get, update, delete) User with ID 'user456' cannot read, update, or delete user 'user123's profile.
+     *   Request: { auth: { uid: 'user456' } }
+     * @principle Enforces document ownership for all operations.
+     */
+    match /users/{userId} {
+      allow get: if isOwner(userId);
+      allow list: if false; // Listing users is not permitted.
+      allow create: if isNewOwner(userId);
+      allow update: if isExistingOwner(userId) && isUserIdNotChanged(userId);
+      allow delete: if isExistingOwner(userId);
+    }
+
+    /**
+     * @description Controls access to product catalog information.
+     * @path /products/{productId}
+     * @allow (get, list) Any user (or no user) can read product information.
+     *   Request: { auth: null }
+     * @deny (create, update, delete) No user can create, update, or delete product information.
+     *   Request: { auth: { uid: 'user123' } }
+     * @principle Allows public read access for product catalog, restricts write access.
+     */
+    match /products/{productId} {
+      allow get, list: if true;
+      allow create, update, delete: if false;
+    }
+
+    /**
+     * @description Controls access to order information for a specific user.
+     * @path /users/{userId}/orders/{orderId}
+     * @allow (create) User with ID 'user123' can create an order for themselves.
+     *   Request: { auth: { uid: 'user123' }, resource: { data: { userId: 'user123', orderDate: '2024-01-02T00:00:00Z', totalAmount: 100, status: 'pending' } } }
+     * @allow (get, list, update, delete) User with ID 'user123' can read, list, update, and delete their own orders.
+     *   Request: { auth: { uid: 'user123' } }
+     * @deny (create) User with ID 'user456' cannot create an order for user 'user123'.
+     *   Request: { auth: { uid: 'user456' }, resource: { data: { userId: 'user123', orderDate: '2024-01-02T00:00:00Z', totalAmount: 100, status: 'pending' } } }
+     * @deny (get, list, update, delete) User with ID 'user456' cannot read, list, update, or delete orders for user 'user123'.
+     *   Request: { auth: { uid: 'user456' } }
+     * @principle Enforces document ownership for all operations.
+     */
+    match /users/{userId}/orders/{orderId} {
+      allow get, list: if isOwner(userId);
+      allow create: if isSignedIn() && request.resource.data.userId == userId;
+      allow update: if isExistingOwner(userId) && isUserIdNotChangedOrders(userId);
+      allow delete: if isExistingOwner(userId);
+    }
+
+    /**
+     * @description Controls access to cart items for a specific user.
+     * @path /users/{userId}/cart_items/{cartItemId}
+     * @allow (create) User with ID 'user123' can create a cart item for themselves.
+     *   Request: { auth: { uid: 'user123' }, resource: { data: { userId: 'user123', productId: 'product456', quantity: 1 } } }
+     * @allow (get, list, update, delete) User with ID 'user123' can read, list, update, and delete their own cart items.
+     *   Request: { auth: { uid: 'user123' } }
+     * @deny (create) User with ID 'user456' cannot create a cart item for user 'user123'.
+     *   Request: { auth: { uid: 'user456' }, resource: { data: { userId: 'user123', productId: 'product456', quantity: 1 } } }
+     * @deny (get, list, update, delete) User with ID 'user456' cannot read, list, update, or delete cart items for user 'user123'.
+     *   Request: { auth: { uid: 'user456' } }
+     * @principle Enforces document ownership for all operations.
+     */
+    match /users/{userId}/cart_items/{cartItemId} {
+      allow get, list: if isOwner(userId);
+      allow create: if isSignedIn() && request.resource.data.userId == userId;
+      allow update: if isExistingOwner(userId) && isUserIdNotChangedCartItems(userId);
+      allow delete: if isExistingOwner(userId);
+    }
+  }
+
+  // Helper function to determine if the user is signed in.
+  function isSignedIn() {
+    return request.auth != null;
+  }
+
+  // Helper function to determine if the user is the owner of the resource.
+  function isOwner(userId) {
+    return isSignedIn() && request.auth.uid == userId;
+  }
+
+  // Helper function to determine if the user is creating their own user document.
+  function isNewOwner(userId) {
+    return isSignedIn() && request.auth.uid == userId && request.resource.data.id == userId;
+  }
+
+  // Helper function to determine if the user is the existing owner of the resource.
+  function isExistingOwner(userId) {
+    return isOwner(userId) && resource != null;
+  }
+
+   // Helper function to determine if the userId is not changed during update.
+   function isUserIdNotChanged(userId) {
+    return request.resource.data.id == resource.data.id;
+  }
+
+  // Helper function to determine if the userId is not changed during update of Orders.
+   function isUserIdNotChangedOrders(userId) {
+    return request.resource.data.userId == resource.data.userId;
+  }
+
+  // Helper function to determine if the userId is not changed during update of CartItems.
+   function isUserIdNotChangedCartItems(userId) {
+    return request.resource.data.userId == resource.data.userId;
+  }
+}
