@@ -30,7 +30,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
             : item
         );
       }
-      return [...prevItems, { id: product.id, name: product.name, price: product.price, quantity, imageId: product.imageIds[0] }];
+      return [...prevItems, { id: product.id, name: product.name, price: product.price, quantity, image: product.images[0] }];
     });
     toast({
         title: "Added to cart",

@@ -1,12 +1,19 @@
 export type Product = {
   id: string;
   name: string;
-  description: string;
-  price: number;
-  imageIds: string[];
   category: string;
+  subcategory: string;
+  price: number;
+  currency: string;
+  description: string;
+  specifications: Record<string, string>;
+  images: string[];
+  rating: number;
+  stock: number;
+  isTrending?: boolean;
   featured?: boolean;
-  trending?: boolean;
+  views?: number;
+  createdAt?: string;
 };
 
 export type CartItem = {
@@ -14,7 +21,7 @@ export type CartItem = {
   name: string;
   price: number;
   quantity: number;
-  imageId: string;
+  image: string;
 };
 
 export type Order = {

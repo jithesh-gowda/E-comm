@@ -12,7 +12,6 @@ import { Input } from '@/components/ui/input';
 import { useRouter } from 'next/navigation';
 import { useEffect } from 'react';
 import Image from 'next/image';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { useToast } from '@/hooks/use-toast';
 
 const formSchema = z.object({
@@ -116,12 +115,12 @@ export default function CheckoutPage() {
             </CardHeader>
             <CardContent className="space-y-4">
               {cartItems.map(item => {
-                const image = PlaceHolderImages.find(img => img.id === item.imageId);
+                const image = item.image;
                 return (
                   <div key={item.id} className="flex items-center justify-between">
                     <div className="flex items-center gap-4">
                       <div className="relative h-16 w-16 rounded-md overflow-hidden">
-                        {image && <Image src={image.imageUrl} alt={item.name} fill className="object-cover" data-ai-hint={image.imageHint} />}
+                        {image && <Image src={image} alt={item.name} fill className="object-cover" />}
                       </div>
                       <div>
                         <p className="font-semibold">{item.name}</p>

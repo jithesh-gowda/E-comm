@@ -8,7 +8,6 @@ import { SheetClose, SheetContent, SheetFooter, SheetHeader, SheetTitle } from '
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { Separator } from '@/components/ui/separator';
 import { Trash2 } from 'lucide-react';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import QuantitySelector from './QuantitySelector';
 
 export default function CartSheet() {
@@ -25,17 +24,15 @@ export default function CartSheet() {
           <ScrollArea className="flex-1">
             <div className="flex flex-col gap-4 p-6">
               {cartItems.map(item => {
-                const image = PlaceHolderImages.find(img => img.id === item.imageId);
                 return (
                   <div key={item.id} className="flex items-center gap-4">
                     <div className="relative h-20 w-20 flex-shrink-0 overflow-hidden rounded-md">
-                      {image ? (
+                      {item.image ? (
                         <Image
-                          src={image.imageUrl}
+                          src={item.image}
                           alt={item.name}
                           fill
                           className="object-cover"
-                          data-ai-hint={image.imageHint}
                         />
                       ) : <div className="h-full w-full bg-muted" />}
                     </div>

@@ -21,10 +21,10 @@ export default function AddToCart({ product }: AddToCartProps) {
 
   return (
     <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
-      <QuantitySelector quantity={quantity} onQuantityChange={setQuantity} />
-      <Button onClick={handleAddToCart} size="lg" className="w-full sm:w-auto bg-accent text-accent-foreground hover:bg-accent/90">
+      <QuantitySelector quantity={quantity} onQuantityChange={setQuantity} maxQuantity={product.stock} />
+      <Button onClick={handleAddToCart} size="lg" className="w-full sm:w-auto bg-accent text-accent-foreground hover:bg-accent/90" disabled={product.stock === 0}>
         <ShoppingCart className="mr-2 h-5 w-5" />
-        Add to Cart
+        {product.stock > 0 ? 'Add to Cart' : 'Out of Stock'}
       </Button>
     </div>
   );

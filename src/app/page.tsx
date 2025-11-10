@@ -3,28 +3,25 @@ import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 
 import { getProducts } from '@/lib/data';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
 import ProductCard from '@/components/ProductCard';
 
 export default async function Home() {
   const allProducts = await getProducts();
   const featuredProducts = allProducts.filter(p => p.featured).slice(0, 4);
-  const heroImage = PlaceHolderImages.find(img => img.id === 'hero-1');
+  const heroImage = "https://images.unsplash.com/photo-1616141893496-fbc65370493e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvY2VhbiUyMHdhdmV8ZW58MHx8fHwxNzYyNjYwMDI2fDA&ixlib=rb-4.1.0&q=80&w=1080";
 
   return (
     <div className="flex flex-col">
       <section className="relative w-full h-[50vh] md:h-[70vh] text-white">
-        {heroImage && (
-          <Image
-            src={heroImage.imageUrl}
-            alt={heroImage.description}
+        <Image
+            src={heroImage}
+            alt="A beautiful coastal wave, representing the ShopWave brand."
             fill
             className="object-cover"
             priority
-            data-ai-hint={heroImage.imageHint}
+            data-ai-hint="ocean wave"
           />
-        )}
         <div className="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center p-4">
           <h1 className="text-4xl md:text-6xl font-headline font-bold mb-4 drop-shadow-lg">
             Welcome to ShopWave

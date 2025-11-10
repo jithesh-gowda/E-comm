@@ -21,7 +21,6 @@ import { getTrendingProducts, getAllProductsForSearch } from '@/lib/data';
 import type { Product } from '@/lib/definitions';
 import { ScrollArea } from './ui/scroll-area';
 import Image from 'next/image';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 function SearchResults({
   trending,
@@ -90,7 +89,7 @@ function SearchResults({
 }
 
 function ProductItem({ product, onClick }: { product: Product; onClick: (id: string) => void }) {
-  const image = PlaceHolderImages.find(img => img.id === product.imageIds[0]);
+  const image = product.images[0];
   return (
     <button
       onClick={() => onClick(product.id)}
@@ -98,14 +97,14 @@ function ProductItem({ product, onClick }: { product: Product; onClick: (id: str
     >
         <div className="relative h-12 w-12 flex-shrink-0 overflow-hidden rounded-md">
             {image ? (
-                <Image src={image.imageUrl} alt={product.name} fill className="object-cover" />
+                <Image src={image} alt={product.name} fill className="object-cover" />
             ) : (
                 <div className="h-full w-full bg-muted" />
             )}
         </div>
         <div className='flex-grow'>
             <p className="text-sm font-medium">{product.name}</p>
-            <p className="text-sm text-primary">${product.price.toFixed(2)}</p>
+            <p className="text-sm text-primary">{product.currency}{product.price.toFixed(2)}</p>
         </div>
     </button>
   );
