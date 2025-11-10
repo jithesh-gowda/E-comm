@@ -7,8 +7,9 @@ const products: Product[] = [
     description: 'Experience immersive sound with these noise-cancelling wireless headphones. Long-lasting battery and comfortable fit for all-day listening.',
     price: 199.99,
     imageIds: ['prod1-img1', 'prod1-img2'],
-    category: 'Electronics',
+    category: 'Electronic Accessories',
     featured: true,
+    trending: true,
   },
   {
     id: '2',
@@ -24,8 +25,9 @@ const products: Product[] = [
     description: 'Track your fitness, receive notifications, and stay connected with this sleek smart watch. Compatible with iOS and Android.',
     price: 249.99,
     imageIds: ['prod3-img1', 'prod3-img2'],
-    category: 'Electronics',
+    category: 'Electronic Accessories',
     featured: true,
+    trending: true,
   },
   {
     id: '4',
@@ -41,8 +43,9 @@ const products: Product[] = [
     description: 'Portable and powerful, this bluetooth speaker delivers crisp, clear audio wherever you go. Up to 12 hours of playtime.',
     price: 79.99,
     imageIds: ['prod5-img1'],
-    category: 'Electronics',
+    category: 'Other Gadgets',
     featured: true,
+    trending: true,
   },
   {
     id: '6',
@@ -58,7 +61,7 @@ const products: Product[] = [
     description: 'Capture stunning photos and 4K video with this professional-grade digital camera. Includes a versatile 18-55mm lens.',
     price: 899.99,
     imageIds: ['prod7-img1'],
-    category: 'Electronics',
+    category: 'Other Gadgets',
   },
   {
     id: '8',
@@ -83,7 +86,7 @@ const products: Product[] = [
     description: 'Achieve your personal best with these lightweight and responsive running shoes, designed for maximum comfort and performance.',
     price: 149.99,
     imageIds: ['prod10-img1'],
-    category: 'Sports',
+    category: 'Sportswear & Shoes',
   },
   {
     id: '11',
@@ -91,7 +94,7 @@ const products: Product[] = [
     description: 'Explore the world from a new perspective with this easy-to-fly drone, featuring a 4K camera and intelligent flight modes.',
     price: 499.99,
     imageIds: ['prod11-img1'],
-    category: 'Electronics',
+    category: 'Other Gadgets',
   },
   {
     id: '12',
@@ -99,7 +102,7 @@ const products: Product[] = [
     description: 'Keep your drinks cold for 24 hours or hot for 12 with this durable stainless steel insulated water bottle. BPA-free.',
     price: 34.99,
     imageIds: ['prod12-img1'],
-    category: 'Accessories',
+    category: 'Cycling Accessories',
   },
   {
     id: '13',
@@ -107,8 +110,9 @@ const products: Product[] = [
     description: 'The latest smartphone with a stunning display and a powerful camera system to capture your moments.',
     price: 999.99,
     imageIds: ['prod13-img1'],
-    category: 'Electronics',
+    category: 'Phones',
     featured: true,
+    trending: true,
   },
   {
     id: '14',
@@ -116,7 +120,8 @@ const products: Product[] = [
     description: 'A thin and light laptop with all-day battery life, perfect for work and entertainment on the go.',
     price: 1299.99,
     imageIds: ['prod14-img1'],
-    category: 'Electronics',
+    category: 'Laptops',
+    trending: true,
   },
   {
     id: '15',
@@ -124,7 +129,7 @@ const products: Product[] = [
     description: 'A versatile tablet for reading, browsing, and watching videos. Crisp display and long battery life.',
     price: 329.99,
     imageIds: ['prod15-img1'],
-    category: 'Electronics',
+    category: 'Other Gadgets',
   },
   {
     id: '16',
@@ -132,7 +137,7 @@ const products: Product[] = [
     description: 'A powerful and sleek mobile phone with a stunning display and advanced camera features.',
     price: 799.99,
     imageIds: ['prod16-img1'],
-    category: 'Electronics',
+    category: 'Phones',
     featured: true,
   },
   {
@@ -141,7 +146,7 @@ const products: Product[] = [
     description: 'High-quality, nutritious organic brown rice. A healthy staple for any meal.',
     price: 5.99,
     imageIds: ['prod17-img1'],
-    category: 'Grocery',
+    category: 'Staples',
   },
   {
     id: '18',
@@ -149,7 +154,7 @@ const products: Product[] = [
     description: 'Perfect for baking, cooking, and all your kitchen needs. A household essential.',
     price: 3.49,
     imageIds: ['prod18-img1'],
-    category: 'Grocery',
+    category: 'Staples',
   },
   {
     id: '19',
@@ -157,7 +162,7 @@ const products: Product[] = [
     description: 'Crisp and juicy apples, sourced from the best orchards. Perfect for a healthy snack.',
     price: 4.99,
     imageIds: ['prod19-img1'],
-    category: 'Grocery',
+    category: 'Vegetables & Fruits',
   },
   {
     id: '20',
@@ -165,7 +170,7 @@ const products: Product[] = [
     description: 'Fresh organic spinach, packed with vitamins and minerals. Great for salads and cooking.',
     price: 2.99,
     imageIds: ['prod20-img1'],
-    category: 'Grocery',
+    category: 'Vegetables & Fruits',
   },
   {
     id: '21',
@@ -173,7 +178,7 @@ const products: Product[] = [
     description: 'Powerful and effective laundry detergent that leaves your clothes fresh and clean.',
     price: 12.99,
     imageIds: ['prod21-img1'],
-    category: 'Grocery',
+    category: 'Household Essentials',
   },
   {
     id: '22',
@@ -181,7 +186,7 @@ const products: Product[] = [
     description: 'The perfect crunchy snack for any occasion. Lightly salted and delicious.',
     price: 2.49,
     imageIds: ['prod22-img1'],
-    category: 'Grocery',
+    category: 'Packaged Foods',
   },
   {
     id: '23',
@@ -189,7 +194,7 @@ const products: Product[] = [
     description: 'A quick and easy meal for when you are short on time. Ready in minutes.',
     price: 1.29,
     imageIds: ['prod23-img1'],
-    category: 'Grocery',
+    category: 'Packaged Foods',
   },
   {
     id: '24',
@@ -197,7 +202,7 @@ const products: Product[] = [
     description: 'Fresh and creamy whole milk, a great source of calcium and protein.',
     price: 1.99,
     imageIds: ['prod24-img1'],
-    category: 'Grocery',
+    category: 'Dairy & Bakery',
   },
   {
     id: '25',
@@ -205,7 +210,7 @@ const products: Product[] = [
     description: 'A delicious loaf of freshly baked artisan sourdough bread. Perfect for sandwiches or toast.',
     price: 5.49,
     imageIds: ['prod25-img1'],
-    category: 'Grocery',
+    category: 'Dairy & Bakery',
   },
   {
     id: '26',
@@ -213,7 +218,7 @@ const products: Product[] = [
     description: 'Fast-acting relief from headaches, muscle pain, and fever. 50 count.',
     price: 7.99,
     imageIds: ['prod26-img1'],
-    category: 'Medicines',
+    category: 'Over-the-Counter',
   },
   {
     id: '27',
@@ -221,7 +226,7 @@ const products: Product[] = [
     description: 'A daily multivitamin supplement to support overall health and wellness. 90 gummies.',
     price: 15.99,
     imageIds: ['prod27-img1'],
-    category: 'Medicines',
+    category: 'Health & Wellness',
   },
   {
     id: '28',
@@ -229,7 +234,7 @@ const products: Product[] = [
     description: 'Easy-to-use digital blood pressure monitor for accurate readings at home.',
     price: 45.99,
     imageIds: ['prod28-img1'],
-    category: 'Medicines',
+    category: 'Medical Devices',
   },
   {
     id: '29',
@@ -237,7 +242,7 @@ const products: Product[] = [
     description: 'Kills 99.9% of germs. With aloe and vitamin E. 8 fl oz bottle.',
     price: 3.99,
     imageIds: ['prod29-img1'],
-    category: 'Medicines',
+    category: 'Personal Care & Hygiene',
   },
   {
     id: '30',
@@ -245,7 +250,7 @@ const products: Product[] = [
     description: 'Soft, absorbent, and hypoallergenic diapers for your baby\'s comfort. Size 4, 120 count.',
     price: 39.99,
     imageIds: ['prod30-img1'],
-    category: 'Medicines',
+    category: 'Baby Care & Essentials',
   },
   {
     id: '31',
@@ -253,7 +258,7 @@ const products: Product[] = [
     description: 'High-quality English willow cricket bat for powerful shots and excellent performance.',
     price: 180.00,
     imageIds: ['prod31-img1'],
-    category: 'Sports',
+    category: 'Sports Equipment',
   },
   {
     id: '32',
@@ -261,7 +266,7 @@ const products: Product[] = [
     description: 'Thick, durable, and eco-friendly yoga mat for a comfortable and stable practice.',
     price: 25.50,
     imageIds: ['prod32-img1'],
-    category: 'Sports',
+    category: 'Fitness & Gym Gear',
   },
   {
     id: '33',
@@ -269,7 +274,7 @@ const products: Product[] = [
     description: 'Lightweight, waterproof, and easy-to-set-up tent for your outdoor adventures.',
     price: 120.00,
     imageIds: ['prod33-img1'],
-    category: 'Sports',
+    category: 'Outdoor & Camping',
   },
   {
     id: '34',
@@ -277,7 +282,7 @@ const products: Product[] = [
     description: 'Aerodynamic and ventilated cycling helmet for safety and comfort on the road.',
     price: 75.00,
     imageIds: ['prod34-img1'],
-    category: 'Sports',
+    category: 'Cycling Accessories',
   },
   {
     id: '35',
@@ -285,9 +290,14 @@ const products: Product[] = [
     description: 'Adjustable dumbbell set for strength training at home. Includes a pair of 10kg dumbbells.',
     price: 55.00,
     imageIds: ['prod35-img1'],
-    category: 'Sports',
+    category: 'Fitness & Gym Gear',
   }
 ];
+
+const electronicsCategories = ['Phones', 'Electronic Accessories', 'Laptops', 'Other Gadgets'];
+const groceryCategories = ['Staples', 'Vegetables & Fruits', 'Household Essentials', 'Packaged Foods', 'Dairy & Bakery'];
+const medicinesCategories = ['Over-the-Counter', 'Health & Wellness', 'Medical Devices', 'Personal Care & Hygiene', 'Baby Care & Essentials'];
+const sportsCategories = ['Sports Equipment', 'Sportswear & Shoes', 'Fitness & Gym Gear', 'Outdoor & Camping', 'Cycling Accessories'];
 
 
 const orders: Order[] = [
@@ -323,12 +333,39 @@ const orders: Order[] = [
 ];
 
 // Simulate API calls
-export const getProducts = async (page = 1, limit = 8, category?: string): Promise<Product[]> => {
+export const getProducts = async (page = 1, limit = 8, category?: string, query?: string): Promise<Product[]> => {
     await new Promise(resolve => setTimeout(resolve, 500));
     let filteredProducts = products;
+
     if (category) {
-      filteredProducts = products.filter(p => p.category === category);
+        const lowerCategory = category.toLowerCase();
+        switch (lowerCategory) {
+            case 'electronics':
+                filteredProducts = products.filter(p => electronicsCategories.includes(p.category));
+                break;
+            case 'grocery':
+                filteredProducts = products.filter(p => groceryCategories.includes(p.category));
+                break;
+            case 'medicines':
+                filteredProducts = products.filter(p => medicinesCategories.includes(p.category));
+                break;
+            case 'sports':
+                filteredProducts = products.filter(p => sportsCategories.includes(p.category));
+                break;
+            default:
+                filteredProducts = products.filter(p => p.category.toLowerCase() === lowerCategory);
+                break;
+        }
     }
+    
+    if (query) {
+        const lowerQuery = query.toLowerCase();
+        filteredProducts = filteredProducts.filter(p => 
+            p.name.toLowerCase().includes(lowerQuery) || 
+            p.category.toLowerCase().includes(lowerQuery)
+        );
+    }
+
     const start = (page - 1) * limit;
     const end = start + limit;
     return filteredProducts.slice(start, end);
@@ -336,11 +373,29 @@ export const getProducts = async (page = 1, limit = 8, category?: string): Promi
 
 export const getProductsByCategory = async (category: string): Promise<Product[]> => {
     await new Promise(resolve => setTimeout(resolve, 500));
-    return products.filter(p => p.category.toLowerCase() === category.toLowerCase());
+    const lowerCategory = category.toLowerCase();
+
+    switch (lowerCategory) {
+        case 'electronics':
+            return products.filter(p => electronicsCategories.includes(p.category));
+        case 'grocery':
+            return products.filter(p => groceryCategories.includes(p.category));
+        case 'medicines':
+            return products.filter(p => medicinesCategories.includes(p.category));
+        case 'sports':
+            return products.filter(p => sportsCategories.includes(p.category));
+        default:
+            return products.filter(p => p.category.toLowerCase() === lowerCategory);
+    }
 };
 
 export const getAllProducts = async (): Promise<Product[]> => {
     await new Promise(resolve => setTimeout(resolve, 100));
+    return products;
+}
+
+export const getAllProductsForSearch = async (): Promise<Product[]> => {
+    await new Promise(resolve => setTimeout(resolve, 300));
     return products;
 }
 
@@ -349,15 +404,45 @@ export const getProductById = async (id: string): Promise<Product | undefined> =
   return products.find(p => p.id === id);
 };
 
-export const getProductCount = async (category?: string): Promise<number> => {
+export const getProductCount = async (category?: string, query?: string): Promise<number> => {
+    let filteredProducts = products;
     if (category) {
-        return products.filter(p => p.category === category).length;
+        const lowerCategory = category.toLowerCase();
+        switch (lowerCategory) {
+            case 'electronics':
+                filteredProducts = products.filter(p => electronicsCategories.includes(p.category));
+                break;
+            case 'grocery':
+                filteredProducts = products.filter(p => groceryCategories.includes(p.category));
+                break;
+            case 'medicines':
+                filteredProducts = products.filter(p => medicinesCategories.includes(p.category));
+                break;
+            case 'sports':
+                filteredProducts = products.filter(p => sportsCategories.includes(p.category));
+                break;
+            default:
+                filteredProducts = products.filter(p => p.category.toLowerCase() === lowerCategory);
+                break;
+        }
     }
-    return products.length;
+    if (query) {
+        const lowerQuery = query.toLowerCase();
+        filteredProducts = filteredProducts.filter(p => 
+            p.name.toLowerCase().includes(lowerQuery) || 
+            p.category.toLowerCase().includes(lowerQuery)
+        );
+    }
+    return filteredProducts.length;
 }
 
 export const getOrdersByUserId = async (userId: string): Promise<Order[]> => {
     await new Promise(resolve => setTimeout(resolve, 500));
     // In a real app, you'd filter by userId
     return orders;
+}
+
+export const getTrendingProducts = async (limit = 5): Promise<Product[]> => {
+    await new Promise(resolve => setTimeout(resolve, 200));
+    return products.filter(p => p.trending).slice(0, limit);
 }

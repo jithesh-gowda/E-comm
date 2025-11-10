@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { LogIn, LogOut, Menu, Search, ShoppingCart, User as UserIcon } from 'lucide-react';
+import { LogIn, LogOut, Menu, ShoppingCart, User as UserIcon } from 'lucide-react';
 import { useAuth } from '@/context/AuthContext';
 import { useCart } from '@/context/CartProvider';
 import { Button } from '@/components/ui/button';
@@ -16,7 +16,7 @@ import {
 } from '@/components/ui/dropdown-menu';
 import CartSheet from './CartSheet';
 import Logo from './Logo';
-import { Input } from './ui/input';
+import Search from './Search';
 
 const navLinks = [
   { href: '/products/category/Electronics', label: 'Electronics' },
@@ -93,8 +93,10 @@ export default function Header() {
 
         <div className="flex flex-1 items-center justify-end gap-4">
             <div className="hidden md:flex flex-1 max-w-sm items-center relative">
-                <Input placeholder="Search products..." className="pr-10" />
-                <Search className="absolute right-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+                <Search />
+            </div>
+            <div className="md:hidden">
+                <Search />
             </div>
 
           <Sheet>

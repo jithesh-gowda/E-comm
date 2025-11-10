@@ -6,6 +6,7 @@ export type Product = {
   imageIds: string[];
   category: string;
   featured?: boolean;
+  trending?: boolean;
 };
 
 export type CartItem = {

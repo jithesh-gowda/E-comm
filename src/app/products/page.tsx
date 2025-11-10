@@ -11,15 +11,21 @@ export default async function ProductsPage({
 }) {
   const page = searchParams['page'] ? Number(searchParams['page']) : 1;
   const category = searchParams['category'] as string | undefined;
+  const query = searchParams['q'] as string | undefined;
+
   const limit = PRODUCTS_PER_PAGE;
   
-  const products = await getProducts(page, limit, category);
-  const totalProducts = await getProductCount(category);
+  const products = await getProducts(page, limit, category, query);
+  const totalProducts = await getProductCount(category, query);
 
   const hasNextPage = (page * limit) < totalProducts;
   const hasPrevPage = page > 1;
 
-  const pageTitle = category ? decodeURIComponent(category) : 'All Products';
+  let pageTitle = category ? decodeURIComponent(category) : 'All Products';
+  if (query) {
+    pageTitle = `Search results for "${query}"`;
+  }
+
 
   return (
     <div className="container mx-auto px-4 py-8">
@@ -35,7 +41,7 @@ export default async function ProductsPage({
         </>
       ) : (
         <div className="text-center py-16">
-            <p className="text-lg text-muted-foreground">No products found in this category.</p>
+            <p className="text-lg text-muted-foreground">{query ? `No products found for "${query}".` : 'No products found in this category.'}</p>
         </div>
       )}
     </div>
