@@ -1,11 +1,11 @@
 'use client';
 
 import Link from 'next/link';
-import { LogIn, LogOut, Menu, ShoppingCart, User as UserIcon, Wand2 } from 'lucide-react';
+import { LogIn, LogOut, Menu, Search, ShoppingCart, User as UserIcon } from 'lucide-react';
 import { useAuth } from '@/context/AuthContext';
 import { useCart } from '@/context/CartProvider';
 import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { Sheet, SheetContent, SheetTrigger, SheetClose } from '@/components/ui/sheet';
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -16,11 +16,19 @@ import {
 } from '@/components/ui/dropdown-menu';
 import CartSheet from './CartSheet';
 import Logo from './Logo';
+import { Input } from './ui/input';
 
 const navLinks = [
-  { href: '/products', label: 'Products' },
-  { href: '/admin/generate-description', label: 'AI Tool', icon: <Wand2 className="h-4 w-4 mr-1" /> },
+  { href: '/products?category=Electronics', label: 'Electronics' },
+  { href: '/products?category=Grocery', label: 'Grocery' },
+  { href: '/products?category=Medicines', label: 'Medicines' },
+  { href: '/products?category=Sports', label: 'Sports' },
 ];
+
+const moreLinks = [
+    { href: '/products', label: 'All Products' },
+    { href: '/admin/generate-description', label: 'AI Tool' },
+]
 
 export default function Header() {
   const { user, logout } = useAuth();
@@ -41,12 +49,14 @@ export default function Header() {
                 <div className="flex flex-col gap-4 p-4">
                   <Logo />
                   <nav className="flex flex-col gap-2">
-                    {navLinks.map((link) => (
-                      <Button key={link.href} variant="ghost" asChild className="justify-start">
-                        <Link href={link.href} className="flex items-center">
-                          {link.icon}{link.label}
-                        </Link>
-                      </Button>
+                    {[...navLinks, ...moreLinks].map((link) => (
+                      <SheetClose asChild key={link.href}>
+                        <Button variant="ghost" asChild className="justify-start">
+                          <Link href={link.href} className="flex items-center">
+                            {link.label}
+                          </Link>
+                        </Button>
+                      </SheetClose>
                     ))}
                   </nav>
                 </div>
@@ -56,18 +66,37 @@ export default function Header() {
           <div className="hidden md:flex">
             <Logo />
           </div>
-          <nav className="hidden items-center gap-4 md:flex">
+          <nav className="hidden items-center gap-2 md:flex">
             {navLinks.map((link) => (
               <Button key={link.href} variant="link" asChild className="text-muted-foreground hover:text-foreground">
-                <Link href={link.href} className="flex items-center">
-                  {link.icon}{link.label}
+                <Link href={link.href}>
+                  {link.label}
                 </Link>
               </Button>
             ))}
+             <DropdownMenu>
+                <DropdownMenuTrigger asChild>
+                    <Button variant="link" className="text-muted-foreground hover:text-foreground">
+                        More
+                    </Button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent>
+                    {moreLinks.map(link => (
+                         <DropdownMenuItem key={link.href} asChild>
+                            <Link href={link.href}>{link.label}</Link>
+                        </DropdownMenuItem>
+                    ))}
+                </DropdownMenuContent>
+            </DropdownMenu>
           </nav>
         </div>
 
-        <div className="flex items-center gap-4">
+        <div className="flex flex-1 items-center justify-end gap-4">
+            <div className="hidden md:flex flex-1 max-w-sm items-center relative">
+                <Input placeholder="Search products..." className="pr-10" />
+                <Search className="absolute right-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+            </div>
+
           <Sheet>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon" className="relative">
